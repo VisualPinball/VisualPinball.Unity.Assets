@@ -46,8 +46,8 @@ Material:
   stringTagMap:
     RenderType: Transparent
   disabledShaderPasses:
-  - RayTracingPrepass
   - MOTIONVECTORS
+  - RayTracingPrepass
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -65,7 +65,8 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints: []
-    m_Floats: []
+    m_Floats:
+    - _RayTracing: 0
     m_Colors:
     - _ThicknessRemap: {r: 0.08784771, g: 0.2641508, b: 0, a: 0}
   m_BuildTextureStacks: []

@@ -43,14 +43,15 @@ Material:
   stringTagMap:
     RenderType: Transparent
   disabledShaderPasses:
-  - RayTracingPrepass
   - MOTIONVECTORS
+  - RayTracingPrepass
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
+    - _RayTracing: 0
     - _Smoothness: 0.7
     - _Thickness: 0.3
     m_Colors:

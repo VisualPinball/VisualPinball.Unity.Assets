@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4365898069776639223}
   - component: {fileID: 9070971270659255541}
   - component: {fileID: 8072988784391941091}
+  - component: {fileID: -1467061220610020984}
   m_Layer: 0
   m_Name: Post, Plastic, Star (1.0625in)
   m_TagString: Untagged
@@ -87,6 +88,32 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &-1467061220610020984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2716828627827821297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b44892bb18ee4a68acee25e959d7b034, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: VisualPinball.Unity::VisualPinball.Unity.RubberGuideComponent
+  _slots:
+  - Id:
+      _a: 5681971005787025724
+      _b: 357780813293479830
+    DisplayName: Default
+    LocalHeight: 0.016732248
+    Profile:
+      Type: 0
+      LocalCenter:
+        x: 0
+        y: 0
+      Radius: 0.004857749
+      ConvexHull: []
+    RubberSupportFriction: 0
 --- !u!1001 &6023873689630153354
 PrefabInstance:
   m_ObjectHideFlags: 0

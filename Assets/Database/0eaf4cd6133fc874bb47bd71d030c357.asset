@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81a98b83d8e16314b9e008c07c0fc397, type: 3}
+  m_Name: 0eaf4cd6133fc874bb47bd71d030c357
+  m_EditorClassIdentifier: VisualPinball.Unity.Editor::VisualPinball.Unity.Editor.Asset
+  Library: {fileID: 11400000, guid: 8f1d38baa6e4ddf459fdb46d7f70bfef, type: 2}
+  Object: {fileID: 5766497426275308309, guid: 0eaf4cd6133fc874bb47bd71d030c357, type: 3}
+  _categoryId: 653dc66c-e2db-429a-aaff-a6c2f62ef14a
+  _addedAt: 2026-12-12T14:58:56.2272046+01:00
+  Description: "Single-sided translucent rollover guide for an outside lane. Rotate 180\xB0 around Y for the opposite side. Fits a pair of 1-inch posts on 1\xBD-inch centers. Place the pivot on the playfield, halfway between the posts. Add a lamp beneath the raised diamond to backlight the plastic. Posts, hardware and lamp are separate."
+  Attributes:
+  - Key: Manufacturer
+    Value: Gottlieb
+  - Key: Part Number
+    Value: A-9393
+  - Key: Length
+    Value: 2.125"
+  - Key: Mounting Centers
+    Value: 1.5"
+  - Key: Post Height
+    Value: 1"
+  - Key: Material
+    Value: Translucent plastic
+  Tags:
+  - TagName: Lane Guide
+  - TagName: Rollover Guide
+  - TagName: Light Hood
+  - TagName: Lane Separator
+  - TagName: Single Sided
+  - TagName: Translucent
+  Links:
+  - Name: Marco Specialties
+    Url: https://www.marcospecialties.com/pinball-parts/PG12
+  - Name: The Pinball Resource
+    Url: https://pbresource.com/rollover.htm
+  GroupBy:
+    GroupBy: 0
+    Object: {fileID: 0}
+  MaterialVariations:
+  - Name: Plastic
+    Target:
+      Object: {fileID: 5766497426275308309, guid: 0eaf4cd6133fc874bb47bd71d030c357, type: 3}
+      Slot: 0
+    Overrides:
+    - Name: Blue
+      Material: {fileID: 2100000, guid: 8f598e2fef768354987d88e2f09e256c, type: 2}
+      Id: 99b59b5a-02ea-4121-98cd-e242334bbad7
+    - Name: Green
+      Material: {fileID: 2100000, guid: 5769c0f53676bfb47a8a8e8e5a738e9d, type: 2}
+      Id: 92cc7470-2fda-4535-af24-b8b9eb26d0b9
+    - Name: Yellow
+      Material: {fileID: 2100000, guid: 7f26656856dfd8b448a0388184544051, type: 2}
+      Id: 8ad800f6-959e-4395-bdb9-3d7eba9c1733
+  DecalVariations: []
+  MaterialDefaults:
+  - VariationName: Plastic
+    OverrideName: Blue
+    Target:
+      Object: {fileID: 5766497426275308309, guid: 0eaf4cd6133fc874bb47bd71d030c357, type: 3}
+      Slot: 0
+  MaterialCombinationRules: []
+  EnvironmentGameObjectName: 
+  ThumbCameraPreset: {fileID: 0}
+  ThumbCameraHeight: 0
+  ThumbCameraPos: {x: 0, y: 0, z: 0}
+  ThumbCameraRot: {x: 0, y: 0, z: 0}
+  UnpackPrefab: 0
+  Quality: 1

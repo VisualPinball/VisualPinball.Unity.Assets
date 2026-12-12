@@ -305,6 +305,8 @@ MonoBehaviour:
       - 031a7529657e2ca4fa842fe80d2ec2b4
       - 9665d81f857fd864f95e5dc0cb966c74
       - 81e3260758cab37478828759c15d4a27
+      - efa98695b869e2a4399641a989ab9796
+      - 0eaf4cd6133fc874bb47bd71d030c357
       m_values:
       - {fileID: 11400000, guid: da7e4504494c87149bdbdda5e140d7c7, type: 2}
       - {fileID: 11400000, guid: 183c586d87590a941a922d4d2ef87241, type: 2}
@@ -590,6 +592,8 @@ MonoBehaviour:
       - {fileID: 11400000, guid: 9e95c365854a08f4db729fb84d935eb0, type: 2}
       - {fileID: 11400000, guid: dd313a82624be14479ed2947873fbfc4, type: 2}
       - {fileID: 11400000, guid: 9b8db2f02cbbcea4895c9d49e48a78da, type: 2}
+      - {fileID: 11400000, guid: 71e3398ed1822854ca30749aefce9089, type: 2}
+      - {fileID: 11400000, guid: 03fd3931de5a6094baaaccf6683bf014, type: 2}
     Categories:
       m_keys:
       - 2b89c0c0-bcd2-4f42-a86c-d16244241e00
@@ -607,6 +611,7 @@ MonoBehaviour:
       - da4947e6-70e4-4592-9c94-dd7ee1013084
       - 33824790-9a35-4e71-a513-a86672759d67
       - 67bdee63-f92c-4aca-92f5-1e16a66a8c45
+      - 653dc66c-e2db-429a-aaff-a6c2f62ef14a
       m_values:
       - Id: 2b89c0c0-bcd2-4f42-a86c-d16244241e00
         Name: Gates
@@ -638,3 +643,5 @@ MonoBehaviour:
         Name: Inserts
       - Id: 67bdee63-f92c-4aca-92f5-1e16a66a8c45
         Name: Assemblies
+      - Id: 653dc66c-e2db-429a-aaff-a6c2f62ef14a
+        Name: Guides

@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81a98b83d8e16314b9e008c07c0fc397, type: 3}
+  m_Name: 7d616c1e114692943bc8bf036f214ec7
+  m_EditorClassIdentifier: 
+  Library: {fileID: 11400000, guid: 8f1d38baa6e4ddf459fdb46d7f70bfef, type: 2}
+  Object: {fileID: 8691191532166814586, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
+  _categoryId: c9aeb0cd-c183-4f61-917d-55b4b2ec9aca
+  _addedAt: 2026-12-12T14:16:23.349756+01:00
+  Description: 'Gottlieb wedge drop target with a 7/8-inch-wide body. Choose a plain face or add a bullseye, bronco or one of two star designs. The decal follows the moving target body.'
+  Attributes:
+  - Key: Manufacturer
+    Value: Gottlieb
+  - Key: Part Number
+    Value: B-11905
+  - Key: Width
+    Value: 0.875"
+  - Key: Author
+    Value: freezy
+  Tags:
+  - TagName: Drop Target
+  - TagName: Wedge
+  Links:
+  - Name: John's Jukes
+    Url: https://flippers.com/catalog_oc/drop-target-b-11905
+  - Name: Pin Games
+    Url: https://pin-games.se/parts/pinball/gottlieb/catalogue.htm
+  GroupBy:
+    GroupBy: 1
+    Object: {fileID: 0}
+  MaterialVariations:
+  - Name: Plastic
+    Target:
+      Object: {fileID: 2139935819313468400, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
+      Slot: 0
+    Overrides:
+    - Name: Black
+      Material: {fileID: 2100000, guid: 90748756f0ed4af4390406729a77604d, type: 2}
+      Id: dc3d2586-9e34-42d5-ad3f-bc7be206fc47
+    - Name: White
+      Material: {fileID: 2100000, guid: 9421ba6484139a242b05b0cf9033c841, type: 2}
+      Id: cc6653e9-cb76-4cbf-82df-d21be2831887
+    - Name: Blue
+      Material: {fileID: 2100000, guid: a56debf4a7944314bb66d0add673b26b, type: 2}
+      Id: e78220ba-f62d-4b71-b8b7-31ede29a83c6
+    - Name: Green
+      Material: {fileID: 2100000, guid: 6e5b9757caeaae740b22f542e9bea868, type: 2}
+      Id: db9b523e-ce18-40a8-9752-fe75b859cde3
+    - Name: Yellow
+      Material: {fileID: 2100000, guid: 05fe9c6d7c7f9c743a829b097c50ca87, type: 2}
+      Id: 0a41a79b-8991-4631-8606-7b919e5b7641
+  DecalVariations:
+  - Name: Bullseye
+    Target:
+      Object: {fileID: 280497717017553544, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
+      Slot: 0
+    Overrides:
+    - Name: Black
+      Material: {fileID: 2100000, guid: 21801f3fe6e72724cab328956753bab4, type: 2}
+      Id: e5170192-7d2f-44ba-a3cd-af305130d339
+    - Name: White
+      Material: {fileID: 2100000, guid: e0ffdcbadd62514449c7c7d3754d80e8, type: 2}
+      Id: d7d318f3-8e4f-477b-aad3-706277935b68
+    - Name: Gold
+      Material: {fileID: 2100000, guid: 90e889b43fdbb924c8d28abe4c07e477, type: 2}
+      Id: 44b8fb2e-b53e-4428-bb61-f815d1240901
+  - Name: Bronco
+    Target:
+      Object: {fileID: 280497717017553544, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
+      Slot: 0
+    Overrides:
+    - Name: Black
+      Material: {fileID: 2100000, guid: ef145d38aa23a2649bd671c9e7a1debe, type: 2}
+      Id: 434604c7-1695-4855-841d-3e5b7417e962
+    - Name: White
+      Material: {fileID: 2100000, guid: de7e7aad4eb16a645a54a140625337c8, type: 2}
+      Id: ceefecb5-92f1-418f-839a-634f0bbfab4d
+    - Name: Gold
+      Material: {fileID: 2100000, guid: 80a95b0f56c11694e8b784380ea774bf, type: 2}
+      Id: daa5adb7-f5bd-42a2-9b7d-8bbe68bf161e
+  - Name: Star 1
+    Target:
+      Object: {fileID: 280497717017553544, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
+      Slot: 0
+    Overrides:
+    - Name: Black
+      Material: {fileID: 2100000, guid: fd07ce54730ed774db6352d03cd6dcfa, type: 2}
+      Id: 1afd57a5-3563-4880-839f-2e8341310847
+    - Name: White
+      Material: {fileID: 2100000, guid: 66fe74f7aef4109478231470a07e38c9, type: 2}
+      Id: 7cf98938-ce00-4d27-9884-4804644a3b0b
+    - Name: Gold
+      Material: {fileID: 2100000, guid: 4188982cecd4fec4cb0fb297f72e1150, type: 2}
+      Id: 20debdae-75ba-4222-a900-b0500ce83647
+  - Name: Star 2
+    Target:
+      Object: {fileID: 280497717017553544, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
+      Slot: 0
+    Overrides:
+    - Name: Black
+      Material: {fileID: 2100000, guid: 1b3a9a64c29d993468b510f4da29ecaa, type: 2}
+      Id: 6c6ef726-01e4-4f7c-a4dd-16b287dffe29
+    - Name: White
+      Material: {fileID: 2100000, guid: 16a1b80e6d215eb4bb75e61719e91cf0, type: 2}
+      Id: 0e8e6eb6-4d80-4ab8-a800-1f7045ef838b
+    - Name: Gold
+      Material: {fileID: 2100000, guid: 3635ec7aa8b8beb4d828ac3bfa1144b5, type: 2}
+      Id: 3e5ee681-9b83-4271-8995-8c32a4ba903b
+  MaterialDefaults:
+  - Name: Red
+    Target:
+      Object: {fileID: 2139935819313468400, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
+      Slot: 0
+  MaterialCombinationRules:
+  - Type: 1
+    Targets:
+    - Object: {fileID: 2139935819313468400, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
+      Slot: 0
+    - Object: {fileID: 280497717017553544, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
+      Slot: 0
+  EnvironmentGameObjectName: Playfield - Target 0.65in
+  ThumbCameraPreset: {fileID: 0}
+  ThumbCameraHeight: 0
+  ThumbCameraPos: {x: 0, y: 0, z: 0}
+  ThumbCameraRot: {x: 0, y: 0, z: 0}
+  UnpackPrefab: 0
+  Quality: 4

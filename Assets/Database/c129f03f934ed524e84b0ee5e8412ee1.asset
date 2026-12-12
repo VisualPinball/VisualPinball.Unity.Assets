@@ -46,14 +46,6 @@ MonoBehaviour:
       Material: {fileID: 2100000, guid: 199d6043047ba704aa2810f07f71e746, type: 2}
       Id: 81fec900-2391-4ec8-afb5-726ca3b58ee0
   DecalVariations:
-  - Name: Diamond
-    Target:
-      Object: {fileID: 4358882356645983593, guid: c129f03f934ed524e84b0ee5e8412ee1, type: 3}
-      Slot: 0
-    Overrides:
-    - Name: Blue
-      Material: {fileID: 2100000, guid: 6c061f5feb0432c43aee089f93421207, type: 2}
-      Id: 38d3440c-c1b4-48eb-b232-a318f425f5c8
   - Name: Rings
     Target:
       Object: {fileID: 4358882356645983593, guid: c129f03f934ed524e84b0ee5e8412ee1, type: 3}

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3571517125558089219}
   - component: {fileID: 7545310403299566077}
   - component: {fileID: 8425485136644544557}
+  - component: {fileID: 8155947083655109725}
   m_Layer: 0
   m_Name: Flipper, Gottlieb, Variant 1 (3in) - Left
   m_TagString: Untagged
@@ -195,3 +196,30 @@ MonoBehaviour:
   Priority: 2
   CalloutMaxQueueTime: -1
   Source: 0
+--- !u!114 &8155947083655109725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7662790737776130916}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5132359707c977b4e9278ac06c70e5aa, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: VisualPinball.Unity::VisualPinball.Unity.FlipperSoundComponent
+  SoundAsset: {fileID: 0}
+  MultiPlayMode: 0
+  Volume: 1
+  Priority: 2
+  CalloutMaxQueueTime: -1
+  Attack: {fileID: 11400000, guid: 945c41e1ff778fd4f8b70796ba57f1f4, type: 2}
+  Up: {fileID: 11400000, guid: 40d512ceaeb7e62488438c451e048e32, type: 2}
+  Reflip: {fileID: 11400000, guid: cbddc2d59568d524f9dd36d78521cf70, type: 2}
+  Down: {fileID: 11400000, guid: 5d5f451d8cc4b614da394bfdba88d7d9, type: 2}
+  ReflipDegrees: 20
+  ReleaseDegrees: 5
+  UpLevel: 1
+  DownLevel: 0.45
+  AttackGain: {x: 0.01, y: 0.635}
+  ReflipGain: {x: 0.8, y: 1}

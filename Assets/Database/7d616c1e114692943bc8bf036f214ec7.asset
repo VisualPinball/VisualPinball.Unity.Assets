@@ -16,7 +16,7 @@ MonoBehaviour:
   Object: {fileID: 8691191532166814586, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
   _categoryId: c9aeb0cd-c183-4f61-917d-55b4b2ec9aca
   _addedAt: 2026-12-12T14:16:23.349756+01:00
-  Description: 'Gottlieb wedge drop target with a 7/8-inch-wide body. Choose a plain face or add a bullseye, bronco or one of two star designs. The decal follows the moving target body.'
+  Description: Gottlieb wedge drop target with a 7/8-inch-wide body. Choose a plain face or add a bullseye, bronco or one of two star designs. The decal follows the moving target body.
   Attributes:
   - Key: Manufacturer
     Value: Gottlieb
@@ -116,7 +116,8 @@ MonoBehaviour:
       Material: {fileID: 2100000, guid: 3635ec7aa8b8beb4d828ac3bfa1144b5, type: 2}
       Id: 3e5ee681-9b83-4271-8995-8c32a4ba903b
   MaterialDefaults:
-  - Name: Red
+  - VariationName: 
+    OverrideName: 
     Target:
       Object: {fileID: 2139935819313468400, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
       Slot: 0
@@ -128,7 +129,7 @@ MonoBehaviour:
     - Object: {fileID: 280497717017553544, guid: 7d616c1e114692943bc8bf036f214ec7, type: 3}
       Slot: 0
   EnvironmentGameObjectName: Playfield - Target 0.65in
-  ThumbCameraPreset: {fileID: 0}
+  ThumbCameraPreset: {fileID: 2655988077585873504, guid: 1badac144d0ed6246a53f1e347adee88, type: 2}
   ThumbCameraHeight: 0
   ThumbCameraPos: {x: 0, y: 0, z: 0}
   ThumbCameraRot: {x: 0, y: 0, z: 0}

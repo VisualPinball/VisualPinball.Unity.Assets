@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 7333766549607005739}
   - component: {fileID: 7795217774749892651}
   - component: {fileID: 7417555640680959031}
+  - component: {fileID: 6704641506089872462}
   m_Layer: 0
   m_Name: Post, Metal, Double Bumper, Round Base (1.1875in)
   m_TagString: Untagged
@@ -61,6 +62,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 257
   m_RendererPriority: 0
   m_Materials:
@@ -82,7 +85,48 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &6704641506089872462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5941633136803709614}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b44892bb18ee4a68acee25e959d7b034, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VisualPinball.Unity::VisualPinball.Unity.RubberGuideComponent
+  _slots:
+  - Id:
+      _a: 4737535856197929124
+      _b: 4203815275714453123
+    DisplayName: Lower
+    LocalHeight: 0.015922623
+    Profile:
+      Type: 0
+      LocalCenter:
+        x: 0
+        y: 0
+      Radius: 0.0016192498
+      ConvexHull: []
+    RubberSupportFriction: 0
+  - Id:
+      _a: 5372980145692150792
+      _b: 12117114700283772336
+    DisplayName: Upper
+    LocalHeight: 0.022129746
+    Profile:
+      Type: 0
+      LocalCenter:
+        x: 0
+        y: 0
+      Radius: 0.0016192498
+      ConvexHull: []
+    RubberSupportFriction: 0

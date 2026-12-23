@@ -352,6 +352,7 @@ GameObject:
   - component: {fileID: 4108597755391958914}
   - component: {fileID: 2771337060486493322}
   - component: {fileID: 2016590367614934049}
+  - component: {fileID: 8521687527775021691}
   m_Layer: 0
   m_Name: Bumper Assembly (Williams)
   m_TagString: Untagged
@@ -1032,3 +1033,21 @@ MonoBehaviour:
   Volume: 1
   Priority: 2
   CalloutMaxQueueTime: -1
+--- !u!114 &8521687527775021691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3723339894401999858}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 008091bbcd17ad9498d4aa2d0fb6e34a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VisualPinball.Unity::VisualPinball.Unity.CollisionSoundComponent
+  SoundAsset: {fileID: 11400000, guid: 6e5123e9e5154ad4ab00165861f3af6f, type: 2}
+  MultiPlayMode: 0
+  Volume: 0.25
+  Priority: 2
+  CalloutMaxQueueTime: -1
+  Source: 0

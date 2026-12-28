@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81a98b83d8e16314b9e008c07c0fc397, type: 3}
+  m_Name: ae915755aee046a6a216186be2979c14
+  m_EditorClassIdentifier: VisualPinball.Unity.Editor::VisualPinball.Unity.Editor.Asset
+  Library: {fileID: 11400000, guid: 8f1d38baa6e4ddf459fdb46d7f70bfef, type: 2}
+  Object: {fileID: 7674449365533326481, guid: ae915755aee046a6a216186be2979c14, type: 3}
+  _categoryId: 33824790-9a35-4e71-a513-a86672759d67
+  _addedAt: 2026-12-28T02:38:28.916151+01:00
+  Description: "Plain 1 \xD7 1 in square playfield insert with a smooth face."
+  Attributes:
+  - Key: Author
+    Value: freezy
+  - Key: Dimensions
+    Value: "1 \xD7 1 in"
+  Tags:
+  - TagName: Square
+  - TagName: Flat
+  - TagName: 1"
+  Links:
+  - Name: Marco Specialties (starburst reference)
+    Url: https://www.marcospecialties.com/pinball-parts/PI-1SSR
+  - Name: Pinball Life (patterned reference)
+    Url: https://www.pinballlife.com/1-square-inserts.html
+  GroupBy:
+    GroupBy: 0
+    Object: {fileID: 7674449365533326481, guid: ae915755aee046a6a216186be2979c14, type: 3}
+  MaterialVariations:
+  - Name: Body
+    Target:
+      Object: {fileID: 7674449365533326481, guid: ae915755aee046a6a216186be2979c14, type: 3}
+      Slot: 0
+    Overrides:
+    - Name: Clear
+      Material: {fileID: 2100000, guid: 5598eff4d3664ebb8f1582f4a826eb3b, type: 2}
+      Id: 1700df54-f3ab-43cb-9008-7003230bb5d8
+    - Name: Amber
+      Material: {fileID: 2100000, guid: 15428aca04ae458f962ce4f1ff5d29fe, type: 2}
+      Id: 02b26c42-5a08-4b3b-aa5e-d0e9c9512d16
+    - Name: Orange
+      Material: {fileID: 2100000, guid: e58f7ef74091478a9bbe51ad3e48b761, type: 2}
+      Id: 6a16f656-7216-4d65-a1c8-c14fe282463e
+    - Name: Yellow
+      Material: {fileID: 2100000, guid: 182fd28dfa9c4c8aa77c323eb23d270b, type: 2}
+      Id: 07f9cf1d-138e-4e2e-b7a2-77f9ed32ac1f
+    - Name: Green
+      Material: {fileID: 2100000, guid: 203d09c02c834e80bf3c3e6e76e65210, type: 2}
+      Id: e41c62a4-12da-4839-9d0e-b0c4f80d5ad6
+    - Name: Teal
+      Material: {fileID: 2100000, guid: 66e02099b87d49fb8c2123d09c6ba137, type: 2}
+      Id: 646c2ef4-7cf8-41dd-9b21-84d2d93b5749
+    - Name: Blue
+      Material: {fileID: 2100000, guid: 04fe6d48196d4233b1f87aba2390860c, type: 2}
+      Id: 59c04940-d3af-46a7-a945-e66f9e10c907
+    - Name: Purple
+      Material: {fileID: 2100000, guid: 509a46594b84496b8b1f8446fa584540, type: 2}
+      Id: 0fdfcd30-5918-4c89-8655-2fad7e6346f3
+  - Name: Cover
+    Target:
+      Object: {fileID: 7674449365533326481, guid: ae915755aee046a6a216186be2979c14, type: 3}
+      Slot: 1
+    Overrides:
+    - Name: Clear
+      Material: {fileID: 2100000, guid: a9d81cb0ecb937a42bc5c03a892faa66, type: 2}
+      Id: 6269bc31-b76e-49ec-a608-ab2e1813f0e1
+    - Name: Amber
+      Material: {fileID: 2100000, guid: e4dbf7cf2914fff419df89e11f85f140, type: 2}
+      Id: 15b8de50-f5fb-45d3-b49d-836e37d56f3d
+    - Name: Orange
+      Material: {fileID: 2100000, guid: 9cfb08a0195873a4cac34604d3771ac1, type: 2}
+      Id: bd23e1b7-ac02-48d7-a4c3-492ecc939aaf
+    - Name: Yellow
+      Material: {fileID: 2100000, guid: 6bc7730df6f26b64689a3ba951e0c8f8, type: 2}
+      Id: 2a4ed178-27b4-48a6-8a43-4a1384a1328e
+    - Name: Green
+      Material: {fileID: 2100000, guid: 4c027d0040968ea4d97648419fc3031e, type: 2}
+      Id: abe97eee-ba18-475c-8d42-1e7110e885f5
+    - Name: Teal
+      Material: {fileID: 2100000, guid: de669ddb364ccc1429a1f851a5d82483, type: 2}
+      Id: b6439242-ec11-4031-95f0-f6a7d925ea77
+    - Name: Blue
+      Material: {fileID: 2100000, guid: 67db3f7256ab467418b2a23e00bf28f0, type: 2}
+      Id: 1dbba5b2-c75d-40b2-a02e-e3fe9d0142b7
+    - Name: Purple
+      Material: {fileID: 2100000, guid: 7ac267f1621e961488f792716559d647, type: 2}
+      Id: 973d47f1-851a-4adf-b215-d05420ffe940
+  DecalVariations: []
+  MaterialDefaults:
+  - VariationName: Body
+    OverrideName: Red
+    Target:
+      Object: {fileID: 7674449365533326481, guid: ae915755aee046a6a216186be2979c14, type: 3}
+      Slot: 0
+  - VariationName: Cover
+    OverrideName: Red
+    Target:
+      Object: {fileID: 7674449365533326481, guid: ae915755aee046a6a216186be2979c14, type: 3}
+      Slot: 1
+  MaterialCombinationRules:
+  - Type: 0
+    Targets:
+    - Object: {fileID: 7674449365533326481, guid: ae915755aee046a6a216186be2979c14, type: 3}
+      Slot: 0
+    - Object: {fileID: 7674449365533326481, guid: ae915755aee046a6a216186be2979c14, type: 3}
+      Slot: 1
+  EnvironmentGameObjectName: Playfield - Inserts
+  ThumbCameraPreset: {fileID: 2655988077585873504, guid: de9f19309ef00e74bb4ce486e8abde9e, type: 2}
+  ThumbCameraHeight: 0
+  ThumbCameraPos: {x: 0, y: 0, z: 0}
+  ThumbCameraRot: {x: 0, y: 0, z: 0}
+  UnpackPrefab: 0
+  Quality: 2

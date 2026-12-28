@@ -72,11 +72,10 @@ Material:
     - _OpticalEdgeGlow: 0.22
     - _OpticalFleckSize: 0.2
     - _OpticalFlecks: 0.841
-    - _OpticalGrain: 0.6
+    - _OpticalGrain: 0.25
     - _OpticalLampGain: 2
     - _OpticalScatter: 1.2
     - _OpticalSpread: 0
-    - _OpticalVariation: 0.908
     - _Smoothness: 0.65
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}

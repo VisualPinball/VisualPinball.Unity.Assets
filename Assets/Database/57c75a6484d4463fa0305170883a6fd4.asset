@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81a98b83d8e16314b9e008c07c0fc397, type: 3}
+  m_Name: 57c75a6484d4463fa0305170883a6fd4
+  m_EditorClassIdentifier: VisualPinball.Unity.Editor::VisualPinball.Unity.Editor.Asset
+  Library: {fileID: 11400000, guid: 8f1d38baa6e4ddf459fdb46d7f70bfef, type: 2}
+  Object: {fileID: 7030599894503291345, guid: 57c75a6484d4463fa0305170883a6fd4, type: 3}
+  _categoryId: 33824790-9a35-4e71-a513-a86672759d67
+  _addedAt: 2026-12-28T02:38:28.913651+01:00
+  Description: "Plain 1\xBD in circle playfield insert with a smooth face."
+  Attributes:
+  - Key: Part Number
+    Value: I_150_R_T_N_RD
+  - Key: Author
+    Value: freezy
+  - Key: Dimensions
+    Value: "1\xBD in"
+  Tags:
+  - TagName: Circle
+  - TagName: Flat
+  - TagName: "1-\xBD\""
+  Links:
+  - Name: Marco Specialties (starburst reference)
+    Url: https://www.marcospecialties.com/pinball-parts/PI-112RRT
+  - Name: Pinball Life
+    Url: https://www.pinballlife.com/1-12-round-transparent-plain-red-playfield-insert.html
+  GroupBy:
+    GroupBy: 0
+    Object: {fileID: 7030599894503291345, guid: 57c75a6484d4463fa0305170883a6fd4, type: 3}
+  MaterialVariations:
+  - Name: Body
+    Target:
+      Object: {fileID: 7030599894503291345, guid: 57c75a6484d4463fa0305170883a6fd4, type: 3}
+      Slot: 0
+    Overrides:
+    - Name: Clear
+      Material: {fileID: 2100000, guid: 6f3670fcf43d43a380cf0875ba16d7ff, type: 2}
+      Id: e8c39b08-dfc5-45e5-b9e4-66256e0fac34
+    - Name: Amber
+      Material: {fileID: 2100000, guid: ecd2a346a1fb49e79d4b1bcef7ddf5ee, type: 2}
+      Id: 0b3130f3-0faf-4f7d-b3be-d350398bf758
+    - Name: Orange
+      Material: {fileID: 2100000, guid: b803f1eda6374827a1b1f92d3bad0579, type: 2}
+      Id: 8acdfd1c-3d58-4630-bf7b-77d70d480446
+    - Name: Yellow
+      Material: {fileID: 2100000, guid: 559bd866ece648ae916a86051ed8fd71, type: 2}
+      Id: 45f347c3-85dc-4463-b288-4727bc84a13d
+    - Name: Green
+      Material: {fileID: 2100000, guid: d5210d04e3ef4dfbbd47348e55a634a4, type: 2}
+      Id: 2550f19e-7806-4913-9cb0-137e6fb7abe1
+    - Name: Teal
+      Material: {fileID: 2100000, guid: f8a73ac2045840f98221cf705b1b9378, type: 2}
+      Id: 0b669892-8c0a-4719-ac78-c46ad38bd9ca
+    - Name: Blue
+      Material: {fileID: 2100000, guid: 86865670b2ef40378a1ee76813346364, type: 2}
+      Id: d981c560-a1ee-4832-843b-50610571213f
+    - Name: Purple
+      Material: {fileID: 2100000, guid: bb7b6b22b99b434eae159fb3b52ac303, type: 2}
+      Id: 4ae6e8e8-3f63-49ac-9458-2bbc929e8160
+  - Name: Cover
+    Target:
+      Object: {fileID: 7030599894503291345, guid: 57c75a6484d4463fa0305170883a6fd4, type: 3}
+      Slot: 1
+    Overrides:
+    - Name: Clear
+      Material: {fileID: 2100000, guid: a9d81cb0ecb937a42bc5c03a892faa66, type: 2}
+      Id: 6b1653e8-f894-413f-b7bf-90dd75aa0606
+    - Name: Amber
+      Material: {fileID: 2100000, guid: e4dbf7cf2914fff419df89e11f85f140, type: 2}
+      Id: 6988b053-92b3-4428-b5c8-6118a709e07a
+    - Name: Orange
+      Material: {fileID: 2100000, guid: 9cfb08a0195873a4cac34604d3771ac1, type: 2}
+      Id: 97dce8ca-7453-41f4-8758-c20fff06b85c
+    - Name: Yellow
+      Material: {fileID: 2100000, guid: 6bc7730df6f26b64689a3ba951e0c8f8, type: 2}
+      Id: 9497ca21-d714-4527-a2b0-ca7017ad87c0
+    - Name: Green
+      Material: {fileID: 2100000, guid: 4c027d0040968ea4d97648419fc3031e, type: 2}
+      Id: 03dc4c08-2f61-4608-bb0f-4948b520e057
+    - Name: Teal
+      Material: {fileID: 2100000, guid: de669ddb364ccc1429a1f851a5d82483, type: 2}
+      Id: cde5a6c5-9122-4156-8661-f92ce2237ecb
+    - Name: Blue
+      Material: {fileID: 2100000, guid: 67db3f7256ab467418b2a23e00bf28f0, type: 2}
+      Id: 8121562e-e8a9-409b-8153-c6daa4f55104
+    - Name: Purple
+      Material: {fileID: 2100000, guid: 7ac267f1621e961488f792716559d647, type: 2}
+      Id: 8b84c1a0-25f0-4e26-9ff2-ba51aa3ee9fc
+  DecalVariations: []
+  MaterialDefaults:
+  - VariationName: Body
+    OverrideName: Red
+    Target:
+      Object: {fileID: 7030599894503291345, guid: 57c75a6484d4463fa0305170883a6fd4, type: 3}
+      Slot: 0
+  - VariationName: Cover
+    OverrideName: Red
+    Target:
+      Object: {fileID: 7030599894503291345, guid: 57c75a6484d4463fa0305170883a6fd4, type: 3}
+      Slot: 1
+  MaterialCombinationRules:
+  - Type: 0
+    Targets:
+    - Object: {fileID: 7030599894503291345, guid: 57c75a6484d4463fa0305170883a6fd4, type: 3}
+      Slot: 0
+    - Object: {fileID: 7030599894503291345, guid: 57c75a6484d4463fa0305170883a6fd4, type: 3}
+      Slot: 1
+  EnvironmentGameObjectName: Playfield - Inserts
+  ThumbCameraPreset: {fileID: 2655988077585873504, guid: de9f19309ef00e74bb4ce486e8abde9e, type: 2}
+  ThumbCameraHeight: 0
+  ThumbCameraPos: {x: 0, y: 0, z: 0}
+  ThumbCameraRot: {x: 0, y: 0, z: 0}
+  UnpackPrefab: 0
+  Quality: 2
